@@ -1,0 +1,41 @@
+{
+  "name": "selectquote-automation",
+  "version": "1.0.0",
+  "description": "Automated test cases for SelectQuote lead conversion process using TypeScript and Playwright with BDD approach",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:playwright": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:install": "playwright install",
+    "test:codegen": "playwright codegen",
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts tests/**/*.ts",
+    "format": "prettier --write src/**/*.ts tests/**/*.ts"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "bdd",
+    "selectquote"
+  ],
+  "author": "SelectQuote Automation Team",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.2",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
